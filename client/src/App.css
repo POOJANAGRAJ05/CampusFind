@@ -1,0 +1,456 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #142d4e;
+    --navy-light: #1e4268;
+    --teal: #0f9d8a;
+    --teal-dark: #087f70;
+    --teal-soft: #dff5ef;
+    --background: #f4f8fa;
+    --white: #ffffff;
+    --text: #243447;
+    --muted: #64748b;
+    --border: #dce5eb;
+    --red: #dc4545;
+    --red-soft: #fff0f0;
+    --green: #16845b;
+    --green-soft: #e5f7ee;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+input,
+textarea,
+select,
+button {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    opacity: 0.92;
+}
+
+input,
+textarea,
+select {
+    color: var(--text);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: linear-gradient(135deg, var(--navy), var(--navy-light));
+    color: var(--white);
+    padding: 26px 8%;
+    box-shadow: 0 4px 14px rgba(20, 45, 78, 0.12);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+    letter-spacing: 0.5px;
+}
+
+header p {
+    margin: 5px 0 0;
+    color: #d5e4f0;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    background: linear-gradient(135deg, #e1f5f0, #eaf2fb);
+    padding: 42px;
+    border-radius: 18px;
+    margin-bottom: 28px;
+    border: 1px solid #d7ebe6;
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: var(--navy);
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   ACTIONS / SEARCH
+========================= */
+
+.actions {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--white);
+    font-size: 16px;
+    outline: none;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.actions input {
+    flex: 1;
+    min-width: 0;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(15, 157, 138, 0.12);
+    outline: none;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 9px;
+    background: var(--teal);
+    color: white;
+    font-weight: 600;
+}
+
+button:hover {
+    background: var(--teal-dark);
+}
+
+
+/* =========================
+   FILTERS
+========================= */
+
+.filters {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.filters button {
+    background: #e8eef3;
+    color: var(--navy);
+    border: 1px solid #d5e0e8;
+    padding: 10px 20px;
+    border-radius: 9px;
+}
+
+.filters button:hover {
+    background: #dce8ef;
+}
+
+.filters button.active-filter {
+    background: var(--navy);
+    color: white;
+    border-color: var(--navy);
+}
+
+
+/* =========================
+   ADVANCED FILTERS
+========================= */
+
+.advanced-filters {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.advanced-filters select {
+    min-width: 180px;
+    padding: 12px 16px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: white;
+    color: var(--text);
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   REPORT FORM
+========================= */
+
+.report-form {
+    display: grid;
+    gap: 14px;
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    margin: 25px 0;
+    border: 1px solid var(--border);
+    box-shadow: 0 5px 20px rgba(20, 45, 78, 0.05);
+}
+
+.report-form h2 {
+    margin-top: 0;
+    color: var(--navy);
+}
+
+.report-form label {
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: -7px;
+}
+
+.report-form textarea,
+.report-form select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: white;
+    color: var(--text);
+    font: inherit;
+}
+
+.report-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.report-form select {
+    appearance: auto;
+}
+
+.report-form select option {
+    background: white;
+    color: var(--text);
+}
+
+.report-form input[type="file"] {
+    padding: 12px;
+    border: 1px dashed #a8bdc9;
+    border-radius: 9px;
+    background: #f7fafc;
+}
+
+.report-form button[type="submit"] {
+    margin-top: 8px;
+}
+
+
+/* =========================
+   ITEMS SECTION
+========================= */
+
+.items {
+    margin-top: 30px;
+    background: white;
+    border-radius: 15px;
+    padding: 28px;
+    border: 1px solid var(--border);
+}
+
+.item-card {
+    text-align: left;
+    padding: 24px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: white;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.item-card:hover {
+    box-shadow: 0 8px 24px rgba(20, 45, 78, 0.08);
+    transform: translateY(-2px);
+}
+
+.item-card h3 {
+    color: var(--navy);
+    margin: 12px 0;
+    font-size: 21px;
+}
+
+.item-card p {
+    color: var(--muted);
+    margin: 7px 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================
+   LOST / FOUND LABELS
+========================= */
+
+.lost {
+    color: var(--red);
+    background: var(--red-soft);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.found {
+    color: var(--green);
+    background: var(--green-soft);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   ITEM IMAGE
+========================= */
+
+.item-image {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0;
+    display: block;
+    border: 1px solid var(--border);
+}
+
+
+/* =========================
+   ITEM ACTION BUTTONS
+========================= */
+
+.item-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+
+.item-actions button {
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
+/* Returned / normal action */
+
+.item-actions button:not(.delete-button) {
+    background: var(--teal);
+    color: white;
+}
+
+
+/* Delete */
+
+.delete-button {
+    background: var(--red-soft);
+    color: #b42323;
+    border: 1px solid #ffd6d6;
+}
+
+.delete-button:hover {
+    background: #ffe0e0;
+}
+
+
+/* =========================
+   DROPDOWN FOCUS
+========================= */
+
+.advanced-filters select:focus,
+.report-form select:focus {
+    border-color: var(--teal);
+    outline: none;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+    header {
+        padding: 22px 6%;
+    }
+    main {
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+    .hero {
+        padding: 28px;
+    }
+    .hero h2 {
+        font-size: 25px;
+    }
+    .actions {
+        flex-direction: column;
+    }
+    .actions button {
+        width: 100%;
+    }
+    .advanced-filters select {
+        flex: 1;
+        min-width: 140px;
+    }
+    .items {
+        padding: 16px;
+    }
+    .item-card {
+        padding: 18px;
+    }
+    .report-form {
+        padding: 20px;
+    }
+}
