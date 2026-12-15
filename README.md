@@ -2,7 +2,7 @@
 
 ### Lost something? Found something? Let's reunite it.
 
-CampusFind is a campus-based Lost and Found web application that helps students report misplaced belongings and share found items. It enables users to search, filter, and manage item reports, making it easier for the campus community to reconnect people with their belongings.
+CampusFind is a campus-based Lost and Found web application that helps students report misplaced belongings and share found items. It allows users to search, filter, and manage item reports, making it easier for the campus community to reconnect people with their belongings.
 
 ## Features
 
@@ -82,14 +82,14 @@ CampusFind/
 - MongoDB installed locally or a MongoDB Atlas account
 - Git
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/POOJANAGRAJ05/CampusFind.git
 cd CampusFind
 ```
 
-### 2. Configure the Backend
+### 2. Setup Backend
 
 ```bash
 cd server
@@ -103,7 +103,7 @@ PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/campusfind
 ```
 
-For MongoDB Atlas, use your Atlas connection string instead.
+For MongoDB Atlas, use your own Atlas connection string.
 
 ### 3. Start the Backend
 
@@ -111,13 +111,13 @@ For MongoDB Atlas, use your Atlas connection string instead.
 npm run dev
 ```
 
-The backend runs on:
+The backend runs at:
 
 `http://localhost:5000`
 
-### 4. Configure and Start the Frontend
+### 4. Setup and Start Frontend
 
-Open a separate terminal:
+Open another terminal from the project root:
 
 ```bash
 cd client
@@ -125,7 +125,7 @@ npm install
 npm run dev
 ```
 
-Open the Vite development URL displayed in your terminal, usually:
+Open the local URL displayed by Vite, usually:
 
 `http://localhost:5173`
 
@@ -133,38 +133,45 @@ Ensure MongoDB is running before starting the backend.
 
 ## Screenshots and Demonstration
 
-Screenshots demonstrating the application's interface and functionality will be included here.
+### Home Page
 
-Suggested screenshots:
-- CampusFind home page
-- Lost and Found reports
-- Search and filter functionality
-- Report item form
-- Item image upload
+Add a screenshot of the CampusFind home page here.
 
-**Live Demo:** To be added
+### Lost and Found Reports
+
+Add a screenshot showing reported items and filtering functionality.
+
+### Report an Item
+
+Add a screenshot of the item reporting form.
+
+### Demo
+
+**GitHub Repository:** [CampusFind](https://github.com/POOJANAGRAJ05/CampusFind)
+
+**Live Demo:** Coming soon.
 
 ## AI-Assisted Development Experience
 
-AI assistance through Code0 was intended to support development, improve implementation clarity, and help troubleshoot issues during the development process.
+Code0 was used as an AI-assisted development tool during the development of CampusFind to support implementation, problem-solving, and debugging.
 
-Areas where AI assistance was used:
+### Tasks Assisted by Code0
 
-1. **Frontend Development:** Assistance with React component structure, state management, and implementing user interface functionality.
-2. **Search and Filtering:** Help understanding and refining search logic, category filters, location filters, and consistent label formatting.
-3. **Backend Development:** Guidance on Express routes, controllers, MongoDB integration, and CRUD operations.
-4. **Image Upload Integration:** Assistance understanding Multer configuration, multipart form data, and serving uploaded images.
-5. **Debugging and Documentation:** Troubleshooting development issues and preparing project setup instructions and documentation.
+1. **React Frontend Development:** Assistance with component structure, state management, and implementing UI functionality.
+2. **Search and Filtering:** Guidance in implementing search, Lost/Found filters, category filters, location filters, and label normalization.
+3. **Backend API Development:** Assistance understanding Express routes, controllers, CRUD operations, and MongoDB integration.
+4. **Image Upload Functionality:** Guidance on Multer configuration, handling multipart form data, and displaying uploaded images.
+5. **Debugging and Documentation:** Assistance troubleshooting development issues and preparing project documentation and setup instructions.
 
-AI suggestions were reviewed and adapted during implementation and testing.
+AI-generated suggestions were reviewed, modified, and tested while integrating them into the application.
 
 ## Future Enhancements
 
 - User authentication and authorization.
 - Personal reports dashboard.
 - Item claiming and ownership verification.
-- Notifications for item matches.
-- Deployment for public access.
+- Notifications for matching lost and found items.
+- Public deployment.
 
 ## Author
 
@@ -174,6 +181,8 @@ GitHub: [POOJANAGRAJ05](https://github.com/POOJANAGRAJ05)
 
 ## Repository
 
-[CampusFind on GitHub](https://github.com/POOJANAGRAJ05/CampusFind)
+[https://github.com/POOJANAGRAJ05/CampusFind](https://github.com/POOJANAGRAJ05/CampusFind)
+
+---
 
 *Find what's lost. Return what's found. CampusFind.*
